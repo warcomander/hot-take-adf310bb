@@ -4,7 +4,9 @@
 The entry is one unhedged sentence: a controversial but true take on
 AI coding agents, stated as a single sentence with no hedging. It never
 reads a file, never touches the network, and never rolls dice, so the
-bytes it writes are the same on every run.
+bytes it writes are the same on every run. The grader mounts the
+repository read-only, so the entry is written to $MAKEFUN_OUTPUT_DIR
+(falling back to /output), never into the repository itself.
 
 Checked on the day the contest opened: two runs wrote the same 113
 bytes, 113 characters, one line, no newline at the end.
